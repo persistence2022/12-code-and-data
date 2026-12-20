@@ -104,6 +104,7 @@ python -B Additional_Analyses/ring_design.py .
 python -B Additional_Analyses/section_response.py .
 python -B Additional_Analyses/study/pooled_model.py .
 python -B Additional_Analyses/study/path_sensitivity.py .
+python -B Additional_Analyses/study/decision_rules.py .
 python -B Additional_Analyses/variable_blocks.py
 ```
 
@@ -114,6 +115,7 @@ python -B Additional_Analyses/variable_blocks.py
 | Local errors, ranking and stress reconstruction | `P3_range.csv`, `P3_ranking.csv`, `default_stress.csv` |
 | Pooled regression and grouped diagnostics | `study/pooled_comparison.csv`, `study/grouped_diagnostic.csv`, `study/training_screen.csv` and `study/histories` |
 | P1 cycle boundaries, beam refinement and angular grids | `study/consecutive_cycles.csv` and `study/angular_sensitivity.csv` |
+| Additional load directions and peak acceptance under beam refinement | `study/probe_shortfall.csv` and `study/peak_margins.csv` |
 | Refits after omitting calibration groups | `study/group_deletions.csv` and `study/group_summary.csv` |
 | Closed variable-amplitude ring histories | `block_phases.csv`, `variable_blocks.csv` |
 
