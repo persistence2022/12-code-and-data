@@ -1,0 +1,14 @@
+{
+  "input_return_difference_N_Nmm_Nmm": [
+    -1.4551915228366852E-11,
+    -5.5879354476928711E-9,
+    -1.862645149230957E-9
+  ],
+  "maximum_global_force_balance_N": 0.0001104608600002084,
+  "changed_pressure_support_area_fraction": 0,
+  "pressure_support_Jaccard": 1,
+  "pressure_weighted_relative_L2": 1.0326372845526148E-5,
+  "maximum_pressure_return_difference_MPa": 0.0035676518418519265,
+  "maximum_gap_return_difference_mm": 1.6151648041540814E-7,
+  "assembled_vertical_contact_force_return_difference_N": -0.075829121778951958
+}

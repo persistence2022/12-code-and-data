@@ -1,0 +1,7 @@
+configuration,axis,relative_change_over_uniform_norm
+default_preload_15percent,N,0.000998212117457846
+default_preload_15percent,Mx,0.000610101623256135
+default_preload_15percent,My,0
+default_plate45_beam110,N,0.629765643274943
+default_plate45_beam110,Mx,0.628637059933056
+default_plate45_beam110,My,0.628637059933056

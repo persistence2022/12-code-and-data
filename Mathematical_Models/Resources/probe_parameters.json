@@ -1,0 +1,33 @@
+{
+  "noise_sd_N": [
+    0,
+    0.001,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "noise_repetitions": 100,
+  "probe_amplitude_N": 1,
+  "goal_path_indices": [
+    1,
+    5,
+    9
+  ],
+  "force_scale_N": 1,
+  "range_floor_N": 1e-06,
+  "fixed_cases": [
+    [
+      0,
+      0
+    ],
+    [
+      0.6,
+      0
+    ],
+    [
+      0.95,
+      45
+    ]
+  ],
+  "noise_model": "Independent zero-mean Gaussian observation errors on the common probe pool. Shared paths and bolts are nested outputs, not physical replicates."
+}

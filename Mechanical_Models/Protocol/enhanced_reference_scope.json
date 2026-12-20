@@ -1,0 +1,7 @@
+{
+  "geometry": "Eight bolts,35mm plates,90mm original12 beams,uniform34kN pretension. Enhanced reduced integration,40/80 transverse ray layers,12 sector-side divisions,6 thickness layers.",
+  "comparison": "Same65 endpoints of the first P1 cycle. Initialization from Lock is excluded from fatigue counting.",
+  "sampling": "96 original material sections and128 fixed circumference positions. The same physical input history is paired before outputs are compared.",
+  "whole_ray80_history": "Only the complete first cycle is used. Later interrupted states are excluded.",
+  "qualification": "The six reported5% checks apply to this paired first cycle. The new P3 cycle has its own output-sampling checks."
+}

@@ -1,0 +1,195 @@
+{
+  "formulation": "Default reduced-integration coarse model. These are separate numerical controls, not enhanced-reference cases.",
+  "counting": "Two P1 cycles,129 endpoints,common34000N reference. Each bolt target is the mean of its12 original SF1 values.",
+  "cases": [
+    {
+      "name": "default_uniform",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 8,
+        "nz": 4
+      },
+      "preload_per_bolt_N": [
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0
+      ],
+      "probes": [
+        {
+          "axis": "N",
+          "sign": 1,
+          "sections": "",
+          "endpoint": "Raw/Prestress_Geometry/default_uniform_N_positive_endpoint.csv"
+        },
+        {
+          "axis": "N",
+          "sign": -1,
+          "sections": "",
+          "endpoint": "Raw/Prestress_Geometry/default_uniform_N_negative_endpoint.csv"
+        },
+        {
+          "axis": "Mx",
+          "sign": 1,
+          "sections": "",
+          "endpoint": "Raw/Prestress_Geometry/default_uniform_Mx_positive_endpoint.csv"
+        },
+        {
+          "axis": "Mx",
+          "sign": -1,
+          "sections": "",
+          "endpoint": "Raw/Prestress_Geometry/default_uniform_Mx_negative_endpoint.csv"
+        },
+        {
+          "axis": "My",
+          "sign": 1,
+          "sections": "",
+          "endpoint": "Raw/Prestress_Geometry/default_uniform_My_positive_endpoint.csv"
+        },
+        {
+          "axis": "My",
+          "sign": -1,
+          "sections": "",
+          "endpoint": "Raw/Prestress_Geometry/default_uniform_My_negative_endpoint.csv"
+        }
+      ],
+      "path_sections": "Raw/Prestress_Geometry/default_uniform_path_sections.csv",
+      "path_inputs": "Raw/Prestress_Geometry/default_uniform_path_endpoint.csv"
+    },
+    {
+      "name": "default_preload_15percent",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 8,
+        "nz": 4
+      },
+      "preload_per_bolt_N": [
+        39100.0,
+        37606.24458405139,
+        34000.0,
+        30393.755415948606,
+        28900.0,
+        30393.755415948606,
+        34000.0,
+        37606.24458405139
+      ],
+      "probes": [
+        {
+          "axis": "N",
+          "sign": 1,
+          "sections": "Raw/Prestress_Geometry/default_preload_15percent_N_positive_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_preload_15percent_N_positive_endpoint.csv"
+        },
+        {
+          "axis": "N",
+          "sign": -1,
+          "sections": "Raw/Prestress_Geometry/default_preload_15percent_N_negative_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_preload_15percent_N_negative_endpoint.csv"
+        },
+        {
+          "axis": "Mx",
+          "sign": 1,
+          "sections": "Raw/Prestress_Geometry/default_preload_15percent_Mx_positive_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_preload_15percent_Mx_positive_endpoint.csv"
+        },
+        {
+          "axis": "Mx",
+          "sign": -1,
+          "sections": "Raw/Prestress_Geometry/default_preload_15percent_Mx_negative_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_preload_15percent_Mx_negative_endpoint.csv"
+        },
+        {
+          "axis": "My",
+          "sign": 1,
+          "sections": "Raw/Prestress_Geometry/default_preload_15percent_My_positive_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_preload_15percent_My_positive_endpoint.csv"
+        },
+        {
+          "axis": "My",
+          "sign": -1,
+          "sections": "Raw/Prestress_Geometry/default_preload_15percent_My_negative_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_preload_15percent_My_negative_endpoint.csv"
+        }
+      ],
+      "path_sections": "Raw/Prestress_Geometry/default_preload_15percent_path_sections.csv",
+      "path_inputs": "Raw/Prestress_Geometry/default_preload_15percent_path_endpoint.csv"
+    },
+    {
+      "name": "default_plate45_beam110",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 45,
+        "bolt_effective_length_mm": 110.0,
+        "nside": 8,
+        "nz": 4
+      },
+      "preload_per_bolt_N": [
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0,
+        34000.0
+      ],
+      "probes": [
+        {
+          "axis": "N",
+          "sign": 1,
+          "sections": "Raw/Prestress_Geometry/default_plate45_beam110_N_positive_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_plate45_beam110_N_positive_endpoint.csv"
+        },
+        {
+          "axis": "N",
+          "sign": -1,
+          "sections": "Raw/Prestress_Geometry/default_plate45_beam110_N_negative_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_plate45_beam110_N_negative_endpoint.csv"
+        },
+        {
+          "axis": "Mx",
+          "sign": 1,
+          "sections": "Raw/Prestress_Geometry/default_plate45_beam110_Mx_positive_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_plate45_beam110_Mx_positive_endpoint.csv"
+        },
+        {
+          "axis": "Mx",
+          "sign": -1,
+          "sections": "Raw/Prestress_Geometry/default_plate45_beam110_Mx_negative_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_plate45_beam110_Mx_negative_endpoint.csv"
+        },
+        {
+          "axis": "My",
+          "sign": 1,
+          "sections": "Raw/Prestress_Geometry/default_plate45_beam110_My_positive_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_plate45_beam110_My_positive_endpoint.csv"
+        },
+        {
+          "axis": "My",
+          "sign": -1,
+          "sections": "Raw/Prestress_Geometry/default_plate45_beam110_My_negative_sections.csv",
+          "endpoint": "Raw/Prestress_Geometry/default_plate45_beam110_My_negative_endpoint.csv"
+        }
+      ],
+      "path_sections": "Raw/Prestress_Geometry/default_plate45_beam110_path_sections.csv",
+      "path_inputs": "Raw/Prestress_Geometry/default_plate45_beam110_path_endpoint.csv"
+    }
+  ]
+}

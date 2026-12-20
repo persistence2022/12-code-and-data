@@ -1,0 +1,6 @@
+mapping,maximum_error_MPa
+axial_only,0.304009654088347
+both_bending_signs_reversed,0.608019308176551
+moment_axes_swapped,0.421694165595497
+first_moment_sign_reversed,0.608019308176551
+second_moment_sign_reversed,0.567835076267954

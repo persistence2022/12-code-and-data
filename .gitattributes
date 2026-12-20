@@ -1,0 +1,4 @@
+* -text
+Enhanced_Example/Physical_Fields/Raw/path_257_fields.mat filter=lfs diff=lfs merge=lfs -text
+Mathematical_Models/Data/Derived/Ring_Family/family_arrays.mat filter=lfs diff=lfs merge=lfs -text
+Mechanical_Models/Raw/Geometry/enhanced_ray80.inp filter=lfs diff=lfs merge=lfs -text

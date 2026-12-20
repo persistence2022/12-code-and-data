@@ -1,0 +1,51 @@
+{
+  "schema": "Enhanced flange contact and cycle field observations",
+  "configuration": {
+    "plate_thickness_mm": 35,
+    "bolt_length_mm": 90,
+    "bolt_radius_mm": 10,
+    "bolt_circle_radius_mm": 350,
+    "load_introduction": "inner",
+    "preload_per_bolt_N": 34000,
+    "solid_formulation": "C3D8R with enhanced hourglass control",
+    "transverse_layers": 40,
+    "sector_side_divisions": 12,
+    "thickness_layers": 6
+  },
+  "units": {
+    "CPRESS": "MPa",
+    "COPEN": "mm",
+    "force": "N",
+    "moment": "N mm",
+    "energy": "N mm",
+    "geometry": "mm"
+  },
+  "local_state_order": [
+    "locked_preload",
+    "axial_negative",
+    "axial_positive",
+    "first_moment_negative",
+    "first_moment_positive",
+    "second_moment_negative",
+    "second_moment_positive"
+  ],
+  "local_amplitude_N_equivalent": 400,
+  "node_order": "Rows of contact_geometry.csv, sorted by native node label",
+  "beam_order": "Rows of beam_coordinates.csv, bolt then initial axial section order",
+  "primary_path_endpoints": 257,
+  "available_path_endpoint_counts": [
+    65,
+    129,
+    257
+  ],
+  "pressure_threshold_MPa": 0.0001,
+  "reference_stress_MPa": 108.22536130248882,
+  "stress_reconstruction": "SF1/A + SM1*sin(theta)/Z - SM2*cos(theta)/Z",
+  "section_area_mm2": 314.1592653589793,
+  "section_modulus_mm3": 785.3981633974482,
+  "material_angle_count": 128,
+  "surface_measure": "Initial quadrilateral tributary nodal areas on the upper interface. Pressure support and COPEN describe separate nodal output fields.",
+  "path_sampling": "The first state is the initialized path input. All subsequent saved prescribed path endpoints are retained. Histories are neither force-closed nor detrended.",
+  "material_reference_MPa": 345,
+  "material_reference_scope": "Descriptive inherited stress reference. The finite element material is elastic."
+}

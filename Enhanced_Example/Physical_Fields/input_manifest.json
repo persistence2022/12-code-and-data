@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "path": "Raw/beam_coordinates.csv",
+      "sha256": "0618f91cbb0aea4bcebdf06b1a7b9143f16952947ce93a51ba7dd888b1a39552",
+      "bytes": 4587
+    },
+    {
+      "path": "Raw/contact_geometry.csv",
+      "sha256": "197654ccf1158c931fce9048e27c8d12bc0f5992ff8eed236357b32ffc417348",
+      "bytes": 997230
+    },
+    {
+      "path": "Raw/local_contact_fields.mat",
+      "sha256": "6a7700837758451c527b0057839d90be777e7d024fc67cf015ed4b132e97a686",
+      "bytes": 1752184
+    },
+    {
+      "path": "Raw/path_129_endpoint_diagnostics.csv",
+      "sha256": "0fdba9ae42f0412c28185bb02c0f4723d0285e7fcc35c75272b0911eaa893bf0",
+      "bytes": 35021
+    },
+    {
+      "path": "Raw/path_129_energies.csv",
+      "sha256": "00f1d5204ac050df74cdba784041d6351bab3acea88894c3c8537fbc7291c9d0",
+      "bytes": 42298
+    },
+    {
+      "path": "Raw/path_129_fields.mat",
+      "sha256": "fa0411f7cd0add93d2d66b272d7f81f9ab4e14c217cf02461afb375071932e8f",
+      "bytes": 32590136
+    },
+    {
+      "path": "Raw/path_257_endpoint_diagnostics.csv",
+      "sha256": "db4b8b0337eb8cd62e943280d45c2ee12436d57b9a0657c39482fac152e39f76",
+      "bytes": 69657
+    },
+    {
+      "path": "Raw/path_257_energies.csv",
+      "sha256": "ce81ae99eb61b09518739419cf4abc705a9ece5523942ee444ea0c4cf4b45c0e",
+      "bytes": 83503
+    },
+    {
+      "path": "Raw/path_257_fields.mat",
+      "sha256": "318c7d9156334b342bb7817f7a1445174ea8fddfe64a98662edb1b0293af8df0",
+      "bytes": 64927032
+    },
+    {
+      "path": "Raw/path_65_endpoint_diagnostics.csv",
+      "sha256": "7e9425f4dbf7d253216e26673647e48a541ea9b0da6d4efe910842a455b9d838",
+      "bytes": 17736
+    },
+    {
+      "path": "Raw/path_65_energies.csv",
+      "sha256": "0a8d2a43679fc5a78688b8a71de131f9b212566ac9b1a927a778e574a8b58718",
+      "bytes": 21694
+    },
+    {
+      "path": "Raw/path_65_fields.mat",
+      "sha256": "04f8b2d93c1ad543a86da214551a237a799bfeb59daf9a09213b2cb4c6c77da1",
+      "bytes": 16421688
+    },
+    {
+      "path": "Raw/training_endpoint_diagnostics.csv",
+      "sha256": "b5a03d5915c0771e82387df9a27eee2d81d0e6de498c7fff674c65d37715a9e9",
+      "bytes": 7425
+    },
+    {
+      "path": "Raw/training_energies.csv",
+      "sha256": "8b4989b9a5db9d0c146830150ac934baf5022baa5927a857c8737c24236ae828",
+      "bytes": 10509
+    },
+    {
+      "path": "field_definitions.json",
+      "sha256": "67c59eabd9e713aeeb53007544e89847e655c6eb7427b3746547d5c155f1c678",
+      "bytes": 1897
+    }
+  ]
+}

@@ -1,0 +1,3244 @@
+{
+  "connection": "Enhanced annular connection with uniform preload and inner-radius loading",
+  "primary_path": "P3",
+  "primary_path_endpoints": 257,
+  "prescribed_input_formula": {
+    "N_kN": "50+25*sin(t+0.61)+7*sin(3*t+0.20)",
+    "Mx_kNm": "10*cos(t-0.40)+3*sin(2*t+0.70)",
+    "My_kNm": "8*sin(2*t+0.90)+4*cos(3*t-0.20)",
+    "t_range": [
+      0,
+      6.283185307179586
+    ]
+  },
+  "acquisitions": {
+    "baseline": {
+      "identifier": "enhanced_uniform",
+      "section_file": "Data/Raw/Baseline/section_resultants.csv",
+      "frame_file": "Data/Raw/Baseline/load_frames.csv",
+      "steps": [
+        "Lock"
+      ],
+      "endpoints": [
+        {
+          "step": "Lock",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "training": {
+      "identifier": "enhanced_training",
+      "section_file": "Data/Raw/Training/section_resultants.csv",
+      "frame_file": "Data/Raw/Training/load_frames.csv",
+      "steps": [
+        "Load_001",
+        "Load_002",
+        "Load_003",
+        "Load_004",
+        "Load_005",
+        "Load_006",
+        "Load_007",
+        "Load_008",
+        "Load_009",
+        "Load_010",
+        "Load_011",
+        "Load_012",
+        "Load_013",
+        "Load_014",
+        "Load_015",
+        "Load_016",
+        "Load_017",
+        "Load_018",
+        "Load_019",
+        "Load_020",
+        "Load_021",
+        "Load_022",
+        "Load_023",
+        "Load_024",
+        "Load_025",
+        "Load_026",
+        "Load_027",
+        "Load_028",
+        "Load_029",
+        "Load_030"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_002",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_003",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_004",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_005",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_006",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_007",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_008",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_009",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_010",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_011",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_012",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_013",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_014",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_015",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_016",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_017",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_018",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_019",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_020",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_021",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_022",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_023",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_024",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_025",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_026",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_027",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_028",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_029",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_030",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "primary_path": {
+      "identifier": "enhanced_new_path_256_intervals",
+      "section_file": "Data/Raw/Primary_Path/section_resultants.csv",
+      "frame_file": "Data/Raw/Primary_Path/load_frames.csv",
+      "steps": [
+        "Load_001",
+        "Load_002",
+        "Load_003",
+        "Load_004",
+        "Load_005",
+        "Load_006",
+        "Load_007",
+        "Load_008",
+        "Load_009",
+        "Load_010",
+        "Load_011",
+        "Load_012",
+        "Load_013",
+        "Load_014",
+        "Load_015",
+        "Load_016",
+        "Load_017",
+        "Load_018",
+        "Load_019",
+        "Load_020",
+        "Load_021",
+        "Load_022",
+        "Load_023",
+        "Load_024",
+        "Load_025",
+        "Load_026",
+        "Load_027",
+        "Load_028",
+        "Load_029",
+        "Load_030",
+        "Load_031",
+        "Load_032",
+        "Load_033",
+        "Load_034",
+        "Load_035",
+        "Load_036",
+        "Load_037",
+        "Load_038",
+        "Load_039",
+        "Load_040",
+        "Load_041",
+        "Load_042",
+        "Load_043",
+        "Load_044",
+        "Load_045",
+        "Load_046",
+        "Load_047",
+        "Load_048",
+        "Load_049",
+        "Load_050",
+        "Load_051",
+        "Load_052",
+        "Load_053",
+        "Load_054",
+        "Load_055",
+        "Load_056",
+        "Load_057",
+        "Load_058",
+        "Load_059",
+        "Load_060",
+        "Load_061",
+        "Load_062",
+        "Load_063",
+        "Load_064",
+        "Load_065",
+        "Load_066",
+        "Load_067",
+        "Load_068",
+        "Load_069",
+        "Load_070",
+        "Load_071",
+        "Load_072",
+        "Load_073",
+        "Load_074",
+        "Load_075",
+        "Load_076",
+        "Load_077",
+        "Load_078",
+        "Load_079",
+        "Load_080",
+        "Load_081",
+        "Load_082",
+        "Load_083",
+        "Load_084",
+        "Load_085",
+        "Load_086",
+        "Load_087",
+        "Load_088",
+        "Load_089",
+        "Load_090",
+        "Load_091",
+        "Load_092",
+        "Load_093",
+        "Load_094",
+        "Load_095",
+        "Load_096",
+        "Load_097",
+        "Load_098",
+        "Load_099",
+        "Load_100",
+        "Load_101",
+        "Load_102",
+        "Load_103",
+        "Load_104",
+        "Load_105",
+        "Load_106",
+        "Load_107",
+        "Load_108",
+        "Load_109",
+        "Load_110",
+        "Load_111",
+        "Load_112",
+        "Load_113",
+        "Load_114",
+        "Load_115",
+        "Load_116",
+        "Load_117",
+        "Load_118",
+        "Load_119",
+        "Load_120",
+        "Load_121",
+        "Load_122",
+        "Load_123",
+        "Load_124",
+        "Load_125",
+        "Load_126",
+        "Load_127",
+        "Load_128",
+        "Load_129",
+        "Load_130",
+        "Load_131",
+        "Load_132",
+        "Load_133",
+        "Load_134",
+        "Load_135",
+        "Load_136",
+        "Load_137",
+        "Load_138",
+        "Load_139",
+        "Load_140",
+        "Load_141",
+        "Load_142",
+        "Load_143",
+        "Load_144",
+        "Load_145",
+        "Load_146",
+        "Load_147",
+        "Load_148",
+        "Load_149",
+        "Load_150",
+        "Load_151",
+        "Load_152",
+        "Load_153",
+        "Load_154",
+        "Load_155",
+        "Load_156",
+        "Load_157",
+        "Load_158",
+        "Load_159",
+        "Load_160",
+        "Load_161",
+        "Load_162",
+        "Load_163",
+        "Load_164",
+        "Load_165",
+        "Load_166",
+        "Load_167",
+        "Load_168",
+        "Load_169",
+        "Load_170",
+        "Load_171",
+        "Load_172",
+        "Load_173",
+        "Load_174",
+        "Load_175",
+        "Load_176",
+        "Load_177",
+        "Load_178",
+        "Load_179",
+        "Load_180",
+        "Load_181",
+        "Load_182",
+        "Load_183",
+        "Load_184",
+        "Load_185",
+        "Load_186",
+        "Load_187",
+        "Load_188",
+        "Load_189",
+        "Load_190",
+        "Load_191",
+        "Load_192",
+        "Load_193",
+        "Load_194",
+        "Load_195",
+        "Load_196",
+        "Load_197",
+        "Load_198",
+        "Load_199",
+        "Load_200",
+        "Load_201",
+        "Load_202",
+        "Load_203",
+        "Load_204",
+        "Load_205",
+        "Load_206",
+        "Load_207",
+        "Load_208",
+        "Load_209",
+        "Load_210",
+        "Load_211",
+        "Load_212",
+        "Load_213",
+        "Load_214",
+        "Load_215",
+        "Load_216",
+        "Load_217",
+        "Load_218",
+        "Load_219",
+        "Load_220",
+        "Load_221",
+        "Load_222",
+        "Load_223",
+        "Load_224",
+        "Load_225",
+        "Load_226",
+        "Load_227",
+        "Load_228",
+        "Load_229",
+        "Load_230",
+        "Load_231",
+        "Load_232",
+        "Load_233",
+        "Load_234",
+        "Load_235",
+        "Load_236",
+        "Load_237",
+        "Load_238",
+        "Load_239",
+        "Load_240",
+        "Load_241",
+        "Load_242",
+        "Load_243",
+        "Load_244",
+        "Load_245",
+        "Load_246",
+        "Load_247",
+        "Load_248",
+        "Load_249",
+        "Load_250",
+        "Load_251",
+        "Load_252",
+        "Load_253",
+        "Load_254",
+        "Load_255",
+        "Load_256",
+        "Load_257"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_002",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_003",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_004",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_005",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_006",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_007",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_008",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_009",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_010",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_011",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_012",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_013",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_014",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_015",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_016",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_017",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_018",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_019",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_020",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_021",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_022",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_023",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_024",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_025",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_026",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_027",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_028",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_029",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_030",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_031",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_032",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_033",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_034",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_035",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_036",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_037",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_038",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_039",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_040",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_041",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_042",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_043",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_044",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_045",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_046",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_047",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_048",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_049",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_050",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_051",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_052",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_053",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_054",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_055",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_056",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_057",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_058",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_059",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_060",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_061",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_062",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_063",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_064",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_065",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_066",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_067",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_068",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_069",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_070",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_071",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_072",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_073",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_074",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_075",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_076",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_077",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_078",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_079",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_080",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_081",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_082",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_083",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_084",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_085",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_086",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_087",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_088",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_089",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_090",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_091",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_092",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_093",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_094",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_095",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_096",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_097",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_098",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_099",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_100",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_101",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_102",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_103",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_104",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_105",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_106",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_107",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_108",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_109",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_110",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_111",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_112",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_113",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_114",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_115",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_116",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_117",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_118",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_119",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_120",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_121",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_122",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_123",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_124",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_125",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_126",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_127",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_128",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_129",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_130",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_131",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_132",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_133",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_134",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_135",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_136",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_137",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_138",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_139",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_140",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_141",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_142",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_143",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_144",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_145",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_146",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_147",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_148",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_149",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_150",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_151",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_152",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_153",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_154",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_155",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_156",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_157",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_158",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_159",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_160",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_161",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_162",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_163",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_164",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_165",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_166",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_167",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_168",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_169",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_170",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_171",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_172",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_173",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_174",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_175",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_176",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_177",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_178",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_179",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_180",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_181",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_182",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_183",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_184",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_185",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_186",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_187",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_188",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_189",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_190",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_191",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_192",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_193",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_194",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_195",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_196",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_197",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_198",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_199",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_200",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_201",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_202",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_203",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_204",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_205",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_206",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_207",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_208",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_209",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_210",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_211",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_212",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_213",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_214",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_215",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_216",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_217",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_218",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_219",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_220",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_221",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_222",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_223",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_224",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_225",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_226",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_227",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_228",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_229",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_230",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_231",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_232",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_233",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_234",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_235",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_236",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_237",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_238",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_239",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_240",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_241",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_242",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_243",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_244",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_245",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_246",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_247",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_248",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_249",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_250",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_251",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_252",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_253",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_254",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_255",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_256",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_257",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "coarse_path": {
+      "identifier": "enhanced_new_path_128_intervals",
+      "section_file": "Data/Raw/Sampling_Reference/section_resultants.csv",
+      "frame_file": "Data/Raw/Sampling_Reference/load_frames.csv",
+      "steps": [
+        "Load_001",
+        "Load_002",
+        "Load_003",
+        "Load_004",
+        "Load_005",
+        "Load_006",
+        "Load_007",
+        "Load_008",
+        "Load_009",
+        "Load_010",
+        "Load_011",
+        "Load_012",
+        "Load_013",
+        "Load_014",
+        "Load_015",
+        "Load_016",
+        "Load_017",
+        "Load_018",
+        "Load_019",
+        "Load_020",
+        "Load_021",
+        "Load_022",
+        "Load_023",
+        "Load_024",
+        "Load_025",
+        "Load_026",
+        "Load_027",
+        "Load_028",
+        "Load_029",
+        "Load_030",
+        "Load_031",
+        "Load_032",
+        "Load_033",
+        "Load_034",
+        "Load_035",
+        "Load_036",
+        "Load_037",
+        "Load_038",
+        "Load_039",
+        "Load_040",
+        "Load_041",
+        "Load_042",
+        "Load_043",
+        "Load_044",
+        "Load_045",
+        "Load_046",
+        "Load_047",
+        "Load_048",
+        "Load_049",
+        "Load_050",
+        "Load_051",
+        "Load_052",
+        "Load_053",
+        "Load_054",
+        "Load_055",
+        "Load_056",
+        "Load_057",
+        "Load_058",
+        "Load_059",
+        "Load_060",
+        "Load_061",
+        "Load_062",
+        "Load_063",
+        "Load_064",
+        "Load_065",
+        "Load_066",
+        "Load_067",
+        "Load_068",
+        "Load_069",
+        "Load_070",
+        "Load_071",
+        "Load_072",
+        "Load_073",
+        "Load_074",
+        "Load_075",
+        "Load_076",
+        "Load_077",
+        "Load_078",
+        "Load_079",
+        "Load_080",
+        "Load_081",
+        "Load_082",
+        "Load_083",
+        "Load_084",
+        "Load_085",
+        "Load_086",
+        "Load_087",
+        "Load_088",
+        "Load_089",
+        "Load_090",
+        "Load_091",
+        "Load_092",
+        "Load_093",
+        "Load_094",
+        "Load_095",
+        "Load_096",
+        "Load_097",
+        "Load_098",
+        "Load_099",
+        "Load_100",
+        "Load_101",
+        "Load_102",
+        "Load_103",
+        "Load_104",
+        "Load_105",
+        "Load_106",
+        "Load_107",
+        "Load_108",
+        "Load_109",
+        "Load_110",
+        "Load_111",
+        "Load_112",
+        "Load_113",
+        "Load_114",
+        "Load_115",
+        "Load_116",
+        "Load_117",
+        "Load_118",
+        "Load_119",
+        "Load_120",
+        "Load_121",
+        "Load_122",
+        "Load_123",
+        "Load_124",
+        "Load_125",
+        "Load_126",
+        "Load_127",
+        "Load_128",
+        "Load_129"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_002",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_003",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_004",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_005",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_006",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_007",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_008",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_009",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_010",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_011",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_012",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_013",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_014",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_015",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_016",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_017",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_018",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_019",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_020",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_021",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_022",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_023",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_024",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_025",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_026",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_027",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_028",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_029",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_030",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_031",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_032",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_033",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_034",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_035",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_036",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_037",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_038",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_039",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_040",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_041",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_042",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_043",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_044",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_045",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_046",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_047",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_048",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_049",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_050",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_051",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_052",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_053",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_054",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_055",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_056",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_057",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_058",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_059",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_060",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_061",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_062",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_063",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_064",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_065",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_066",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_067",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_068",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_069",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_070",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_071",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_072",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_073",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_074",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_075",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_076",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_077",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_078",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_079",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_080",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_081",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_082",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_083",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_084",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_085",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_086",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_087",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_088",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_089",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_090",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_091",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_092",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_093",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_094",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_095",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_096",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_097",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_098",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_099",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_100",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_101",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_102",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_103",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_104",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_105",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_106",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_107",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_108",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_109",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_110",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_111",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_112",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_113",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_114",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_115",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_116",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_117",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_118",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_119",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_120",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_121",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_122",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_123",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_124",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_125",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_126",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_127",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_128",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_129",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "earlier_path": {
+      "identifier": "enhanced_new_path_64_intervals",
+      "section_file": "Data/Raw/Earlier_Reference/section_resultants.csv",
+      "frame_file": "Data/Raw/Earlier_Reference/load_frames.csv",
+      "steps": [
+        "Load_001",
+        "Load_002",
+        "Load_003",
+        "Load_004",
+        "Load_005",
+        "Load_006",
+        "Load_007",
+        "Load_008",
+        "Load_009",
+        "Load_010",
+        "Load_011",
+        "Load_012",
+        "Load_013",
+        "Load_014",
+        "Load_015",
+        "Load_016",
+        "Load_017",
+        "Load_018",
+        "Load_019",
+        "Load_020",
+        "Load_021",
+        "Load_022",
+        "Load_023",
+        "Load_024",
+        "Load_025",
+        "Load_026",
+        "Load_027",
+        "Load_028",
+        "Load_029",
+        "Load_030",
+        "Load_031",
+        "Load_032",
+        "Load_033",
+        "Load_034",
+        "Load_035",
+        "Load_036",
+        "Load_037",
+        "Load_038",
+        "Load_039",
+        "Load_040",
+        "Load_041",
+        "Load_042",
+        "Load_043",
+        "Load_044",
+        "Load_045",
+        "Load_046",
+        "Load_047",
+        "Load_048",
+        "Load_049",
+        "Load_050",
+        "Load_051",
+        "Load_052",
+        "Load_053",
+        "Load_054",
+        "Load_055",
+        "Load_056",
+        "Load_057",
+        "Load_058",
+        "Load_059",
+        "Load_060",
+        "Load_061",
+        "Load_062",
+        "Load_063",
+        "Load_064",
+        "Load_065"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_002",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_003",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_004",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_005",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_006",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_007",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_008",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_009",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_010",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_011",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_012",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_013",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_014",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_015",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_016",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_017",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_018",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_019",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_020",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_021",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_022",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_023",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_024",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_025",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_026",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_027",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_028",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_029",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_030",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_031",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_032",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_033",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_034",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_035",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_036",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_037",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_038",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_039",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_040",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_041",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_042",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_043",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_044",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_045",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_046",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_047",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_048",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_049",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_050",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_051",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_052",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_053",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_054",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_055",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_056",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_057",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_058",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_059",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_060",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_061",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_062",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_063",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_064",
+          "frame": 1,
+          "time": 1.0
+        },
+        {
+          "step": "Load_065",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "axial_positive": {
+      "identifier": "enhanced_inner_axial_positive_400N",
+      "section_file": "Data/Raw/Local_Probes/axial_positive/section_resultants.csv",
+      "frame_file": "Data/Raw/Local_Probes/axial_positive/load_frames.csv",
+      "steps": [
+        "Load_001"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "axial_negative": {
+      "identifier": "enhanced_inner_axial_negative_400N",
+      "section_file": "Data/Raw/Local_Probes/axial_negative/section_resultants.csv",
+      "frame_file": "Data/Raw/Local_Probes/axial_negative/load_frames.csv",
+      "steps": [
+        "Load_001"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "bending_x_positive": {
+      "identifier": "enhanced_inner_bending_x_positive_400N",
+      "section_file": "Data/Raw/Local_Probes/bending_x_positive/section_resultants.csv",
+      "frame_file": "Data/Raw/Local_Probes/bending_x_positive/load_frames.csv",
+      "steps": [
+        "Load_001"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "bending_x_negative": {
+      "identifier": "enhanced_inner_bending_x_negative_400N",
+      "section_file": "Data/Raw/Local_Probes/bending_x_negative/section_resultants.csv",
+      "frame_file": "Data/Raw/Local_Probes/bending_x_negative/load_frames.csv",
+      "steps": [
+        "Load_001"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "bending_y_positive": {
+      "identifier": "enhanced_inner_bending_y_positive_400N",
+      "section_file": "Data/Raw/Local_Probes/bending_y_positive/section_resultants.csv",
+      "frame_file": "Data/Raw/Local_Probes/bending_y_positive/load_frames.csv",
+      "steps": [
+        "Load_001"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    },
+    "bending_y_negative": {
+      "identifier": "enhanced_inner_bending_y_negative_400N",
+      "section_file": "Data/Raw/Local_Probes/bending_y_negative/section_resultants.csv",
+      "frame_file": "Data/Raw/Local_Probes/bending_y_negative/load_frames.csv",
+      "steps": [
+        "Load_001"
+      ],
+      "endpoints": [
+        {
+          "step": "Load_001",
+          "frame": 1,
+          "time": 1.0
+        }
+      ]
+    }
+  },
+  "training_targets_N_equivalent": [
+    [
+      0.0,
+      -48000.0,
+      -48000.0
+    ],
+    [
+      0.0,
+      -48000.0,
+      0.0
+    ],
+    [
+      0.0,
+      -48000.0,
+      48000.0
+    ],
+    [
+      0.0,
+      0.0,
+      48000.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -48000.0
+    ],
+    [
+      0.0,
+      48000.0,
+      -48000.0
+    ],
+    [
+      0.0,
+      48000.0,
+      0.0
+    ],
+    [
+      0.0,
+      48000.0,
+      48000.0
+    ],
+    [
+      50000.0,
+      48000.0,
+      48000.0
+    ],
+    [
+      50000.0,
+      48000.0,
+      0.0
+    ],
+    [
+      50000.0,
+      48000.0,
+      -48000.0
+    ],
+    [
+      50000.0,
+      0.0,
+      -48000.0
+    ],
+    [
+      50000.0,
+      0.0,
+      0.0
+    ],
+    [
+      50000.0,
+      0.0,
+      48000.0
+    ],
+    [
+      50000.0,
+      -48000.0,
+      48000.0
+    ],
+    [
+      50000.0,
+      -48000.0,
+      0.0
+    ],
+    [
+      50000.0,
+      -48000.0,
+      -48000.0
+    ],
+    [
+      100000.0,
+      -48000.0,
+      -48000.0
+    ],
+    [
+      100000.0,
+      -48000.0,
+      0.0
+    ],
+    [
+      100000.0,
+      -48000.0,
+      48000.0
+    ],
+    [
+      100000.0,
+      0.0,
+      48000.0
+    ],
+    [
+      100000.0,
+      0.0,
+      0.0
+    ],
+    [
+      100000.0,
+      0.0,
+      -48000.0
+    ],
+    [
+      100000.0,
+      48000.0,
+      -48000.0
+    ],
+    [
+      100000.0,
+      48000.0,
+      0.0
+    ],
+    [
+      100000.0,
+      48000.0,
+      48000.0
+    ]
+  ],
+  "training_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "excluded_repeat_indices": [
+    28,
+    29,
+    30
+  ],
+  "geometry": {
+    "reference_radius_mm": 350,
+    "bolt_radius_mm": 10,
+    "plate_thickness_mm": 35,
+    "bolt_length_mm": 90,
+    "fixed_sections": 96,
+    "material_angles": 128,
+    "preload_N_per_bolt": 34000
+  },
+  "input_units": [
+    "N",
+    "N",
+    "N"
+  ],
+  "input_definition": [
+    "N",
+    "Mx/350mm",
+    "My/350mm"
+  ],
+  "output_units": {
+    "mean_force": "N",
+    "section_coefficients": "MPa"
+  },
+  "coefficient_definition": [
+    "SF1/(100*pi)",
+    "SM1/(250*pi)",
+    "SM2/(250*pi)"
+  ],
+  "stress_definition": "a+b*sin(theta)-c*cos(theta)",
+  "same_configuration": "All calibration states and path histories describe the same deterministic connection."
+}

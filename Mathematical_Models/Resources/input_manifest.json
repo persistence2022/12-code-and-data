@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "path": "Data/Derived/Default_Connection/prediction_arrays.mat",
+      "bytes": 669888,
+      "sha256": "46d8b30f6408ee52d468bd895839c0e5da0d1679557eabdb7f16d0ae66ab83ee",
+      "role": "Derived calibration matrices, initial response maps and four prescribed eight-force reference histories for the default connection."
+    },
+    {
+      "path": "Data/Derived/Default_Connection/local_transfer.mat",
+      "bytes": 489,
+      "sha256": "b4069e4453922c90c5c1e54f82caab3f6ec6ce65ad1c30c5a68f18a560e795f8",
+      "role": "Derived eight-bolt by three-input local transfer matrices at the two loading radii, computed from signed perturbation responses."
+    },
+    {
+      "path": "Data/Derived/Ring_Family/family_arrays.mat",
+      "bytes": 201964637,
+      "sha256": "850474f3f44c4df0da9d874143636cc878fba7f57967eadd5f320a725e7f6836",
+      "role": "Derived stiffness and transfer matrices for 72 nominal ring configurations and their prescribed multiaxial load and force histories."
+    },
+    {
+      "path": "Data/Derived/Probe_Design/input_arrays.mat",
+      "bytes": 735139,
+      "sha256": "9b81f96624acae3d536d1ce318eea5c0488046b9ac76a166a696f5a53ea5e3ab",
+      "role": "Derived candidate probe matrices, selected query designs and twelve prescribed input-history phases for the target-weighted design study."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P1_inner.csv",
+      "bytes": 2127635,
+      "sha256": "3faeaedf56187385d4e70c454b3c31078e1dd683fd3cf8bbbfb39b995e683654",
+      "role": "129-endpoint, 96-section axial-force and bending-moment history for P1 inner."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P1_outer.csv",
+      "bytes": 2119028,
+      "sha256": "4a650f0bbcaf77ac34ec1d945e0f822465e192f2ba4bc64f5aebb0f2d50d4b52",
+      "role": "129-endpoint, 96-section axial-force and bending-moment history for P1 outer."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P2_inner.csv",
+      "bytes": 2128201,
+      "sha256": "d09e29c28f8549d525742519c663a383db7c4cb6363e577e41c3c2c0669e16d6",
+      "role": "129-endpoint, 96-section axial-force and bending-moment history for P2 inner."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P2_outer.csv",
+      "bytes": 2117654,
+      "sha256": "64b0aaa853295390de89328deae97fc5abc7ac33b7289492a0c3ef305c7b14c5",
+      "role": "129-endpoint, 96-section axial-force and bending-moment history for P2 outer."
+    },
+    {
+      "path": "Data/Derived/Probe_Design/mixed_amplitude_results.csv",
+      "bytes": 32640700,
+      "sha256": "9b32d9eb4e560dca44bef847e9674bd056a477cf0c84bfd782dc56f01e19438f",
+      "role": "Individual method, design, operator, path and synthetic-noise-draw metrics for the mixed-amplitude probe experiment."
+    },
+    {
+      "path": "Data/Derived/Probe_Design/mixed_amplitude_intervals.csv",
+      "bytes": 274839,
+      "sha256": "c7e6e3eddb1da2c84653066ea9c09c53eceb43682ab9cf86071035b9fc5fe37f",
+      "role": "Per-operator and per-path marginal demand quantiles, reference inclusion and decision summaries for the mixed-amplitude experiment."
+    },
+    {
+      "path": "Data/Derived/Probe_Design/equal_energy_results.csv",
+      "bytes": 32251814,
+      "sha256": "af6af61ef87f63a2cda8ace2064743bb037ff3f2dc20f6dfb87bc467cfc0ec3c",
+      "role": "Individual method, design, operator, path and synthetic-noise-draw metrics for the equal-norm probe experiment."
+    },
+    {
+      "path": "Data/Derived/Probe_Design/equal_energy_intervals.csv",
+      "bytes": 273952,
+      "sha256": "581f186beb648e5e4f6233f67961addc09a7c0c9f182fc321d85b5119095ff4d",
+      "role": "Per-operator and per-path marginal demand quantiles, reference inclusion and decision summaries for the equal-norm experiment."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/training_inner_endpoints.csv",
+      "bytes": 102181,
+      "sha256": "0e9049d99676d3db5988e083b40cda7e9f1622fbfd1fefd0c91d5cf90abfd0c2",
+      "role": "Inner-radius finite-element acquisition endpoints containing 27 unique calibration states and three excluded repeated controls."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/baseline_endpoints.csv",
+      "bytes": 23327,
+      "sha256": "1bafde57c49b90431b1eea031f98114e587f7b36de7992c1f7708fd4e2aae774",
+      "role": "Locked-state finite-element acquisition records used for the local force intercept."
+    },
+    {
+      "path": "Data/Raw/Default_Connection/training_outer_endpoints.csv",
+      "bytes": 102642,
+      "sha256": "2ab5880361d74134dee5d60888d73df15f0ea678e1bf4f4bd8abc3f11cfc34b2",
+      "role": "Outer-radius finite-element acquisition endpoints containing 27 unique calibration states and three excluded repeated controls."
+    }
+  ]
+}

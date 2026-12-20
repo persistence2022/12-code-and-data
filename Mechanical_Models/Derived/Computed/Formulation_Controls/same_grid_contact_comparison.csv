@@ -1,0 +1,3 @@
+reference,comparison,weighted_pressure_L2_relative,positive_pressure_support_Jaccard,maximum_pressure_difference_MPa
+reduced_ray10,enhanced_ray10,0.0450582165772639,0.966004555905122,0.852627347753397
+incompatible_ray10,enhanced_ray10,0.00232270843633791,1,0.0423325033627027

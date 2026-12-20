@@ -1,0 +1,299 @@
+{
+  "files": [
+    {
+      "path": "Code/Analysis/analyze_noise_results.m",
+      "sha256": "35caef618d35cf74639614a294c2fce24db4337e30a63405153df667d9516f2e",
+      "bytes": 2298
+    },
+    {
+      "path": "Code/Analysis/analyze_probe_design.m",
+      "sha256": "0cee2c6deec1fa955d88e18b94e7b9c763af624f361d5c6ff11b6814a266a9de",
+      "bytes": 2388
+    },
+    {
+      "path": "Code/Analysis/recompute_default_predictions.m",
+      "sha256": "c8abe3dc30240f4b50ca7dd6cf6a1a16c45f01f950c142f39f21805359477dcf",
+      "bytes": 3271
+    },
+    {
+      "path": "Code/Analysis/recompute_fixed_stress.m",
+      "sha256": "02da1f1ba62127a020c7cba14d62d6146975f1c70a0ef369e7f9bcee467e194c",
+      "bytes": 2180
+    },
+    {
+      "path": "Code/Analysis/recompute_prediction_controls.m",
+      "sha256": "63c27640d2effab8b2147852145b0b7280d066868189d9dc3cdda86358861d13",
+      "bytes": 3620
+    },
+    {
+      "path": "Code/Analysis/recompute_probe_noise.m",
+      "sha256": "414c60c6ed8e3d5310afceb761713010774fdf16c1f97eb3bbda35c9aeb565fb",
+      "bytes": 6655
+    },
+    {
+      "path": "Code/Analysis/ring_parameters.m",
+      "sha256": "0c414c5d4a56de051ce1eff750e5c4cbf56c3896e12198cb0e866ac844743dc6",
+      "bytes": 540
+    },
+    {
+      "path": "Code/Analysis/verify_force_prediction_error.m",
+      "sha256": "992eefc87782bb52ca024601578d4af969b47fec6b4a345ac9a0ee25e309b378",
+      "bytes": 2238
+    },
+    {
+      "path": "Code/Analysis/verify_theoretical_relations.m",
+      "sha256": "74dcbd6fe57e7463eda52dd94d03161e97f5e3f4d93073ea7f385756d4b82015",
+      "bytes": 3063
+    },
+    {
+      "path": "Code/Models/analyze_ring_family.m",
+      "sha256": "8a1de45816bbe74b514f00035203736292410d54055539a8fe16ddc446561806",
+      "bytes": 5170
+    },
+    {
+      "path": "Code/Models/compute_decision_bounds.m",
+      "sha256": "a6579bd837f551df28af578635557a42d9a89825c19efd9e56a17600175edb57",
+      "bytes": 783
+    },
+    {
+      "path": "Code/Models/count_range_power.m",
+      "sha256": "725e50a1c0cc76e852e7d98b1b1c0f6d91649fa40310fdf31c3dbab64728f398",
+      "bytes": 541
+    },
+    {
+      "path": "Code/Models/evaluate_fixed_point_predictions.m",
+      "sha256": "2667c0d2164efc8442ba035e96cab640998e7bc8dcef2bf2ed2c32d300f6aeca",
+      "bytes": 3054
+    },
+    {
+      "path": "Code/Models/evaluate_force_histories.m",
+      "sha256": "08a2b1ccc43a9d71000305c7e44017ea7314c5ce963f0a27fea120cb69afebdc",
+      "bytes": 3234
+    },
+    {
+      "path": "Code/Models/fit_default_response_models.m",
+      "sha256": "57a162b233773fab01d204fb7bc9ae76e63e20af5a7c4fd681d36a6a77109db9",
+      "bytes": 1075
+    },
+    {
+      "path": "Code/Models/fit_gaussian_process_expanded_budget.m",
+      "sha256": "badf67b4d7dc68af83641b1cd534e7c8501354ca603f20001bf8540187314456",
+      "bytes": 1673
+    },
+    {
+      "path": "Code/Models/fit_gaussian_process_initial_budget.m",
+      "sha256": "8362df2ac4074cbf48cf1e2f6ae94bc04d33a43eb4284b21cbf3bf9375c76234",
+      "bytes": 1670
+    },
+    {
+      "path": "Code/Models/fit_gaussian_process_regularized.m",
+      "sha256": "e57b8c1119298f29ba1670b504046ddb8dda84d4f3b4f0c33f7f33bd20fe54f9",
+      "bytes": 1743
+    },
+    {
+      "path": "Code/Models/fit_normalized_gaussian_process.m",
+      "sha256": "5c458ccd04c42d276f7002701273bea51b6ce3b4f5eb59a5f61ce7a1371956c0",
+      "bytes": 2292
+    },
+    {
+      "path": "Code/Models/fit_response_maps.m",
+      "sha256": "c905f70efc88a8ff8d144e264f8b362f625ac7c16225ddfe93d0f2ba5bd0a6e8",
+      "bytes": 1347
+    },
+    {
+      "path": "Code/Models/fit_transfer_operator.m",
+      "sha256": "94a3ee0e3f824f34d1f3f68e5640ca6f0eced2da1d071f050f500d97e436be04",
+      "bytes": 1767
+    },
+    {
+      "path": "Code/Models/fit_two_gain_operator.m",
+      "sha256": "d36933d0265c02f669d03afbba27de3f1311dd549c21d4bbfcdc0a426c80b822",
+      "bytes": 673
+    },
+    {
+      "path": "Code/Models/interpolate_response_samples.m",
+      "sha256": "f4fefde1f2094eafe3e8bb8d35c5517ebd4c9371328be971ac9da065d5178d4b",
+      "bytes": 860
+    },
+    {
+      "path": "Code/Models/predict_default_response_models.m",
+      "sha256": "6bc85add46bf04059301b6bb751dc2cbd2d86254482fcd5ed89fde5df3e1f4f2",
+      "bytes": 624
+    },
+    {
+      "path": "Code/Models/predict_gaussian_process.m",
+      "sha256": "49bfd05115dd2e81335a7a83394aaa1b8e8126dd6fdca8a0caa654e392a92c96",
+      "bytes": 501
+    },
+    {
+      "path": "Code/Models/predict_gaussian_process_prepared.m",
+      "sha256": "114f6531ffb134dace55151eed3131ca3117445f1bb6ec8f3479a0828cc503a6",
+      "bytes": 720
+    },
+    {
+      "path": "Code/Models/predict_global_response.m",
+      "sha256": "63e9215e9c9cfd456174682d4f62d34dfc011d19c076e2374f95c2f57e86bec6",
+      "bytes": 823
+    },
+    {
+      "path": "Code/Models/predict_response_maps.m",
+      "sha256": "4f15d9217a99b2e1c6125a414f8d772a52c957bf671dbbeae36c94f0090a4c00",
+      "bytes": 1199
+    },
+    {
+      "path": "Code/Models/predict_rotational_average.m",
+      "sha256": "5ae05670b8399f88569d3310331c3fa892f11f859501199cba86e29027366deb",
+      "bytes": 355
+    },
+    {
+      "path": "Code/Models/predict_transfer_history.m",
+      "sha256": "bcf47d0d851cab44f227f7d6390d36d5dafcbceb381386cbe04979400c50472a",
+      "bytes": 170
+    },
+    {
+      "path": "Code/Models/prepare_gaussian_process.m",
+      "sha256": "ccf764253d007d4601fafb8bcfa8886f65df766a342ebeebedbd45791dddcbb8",
+      "bytes": 359
+    },
+    {
+      "path": "Code/Models/range_power_demand.m",
+      "sha256": "995afecce792b419fefedf51a5aa59eb53bad92dcefbacf97610ca4a915d4c4b",
+      "bytes": 311
+    },
+    {
+      "path": "Code/Models/reconstruct_fixed_point_stress.m",
+      "sha256": "9c97af75f33c12037ede094e8ece380001b74c02fd56ffd0e7350884a7ffe71b",
+      "bytes": 528
+    },
+    {
+      "path": "Code/Models/ring_load_history.m",
+      "sha256": "eb89c116f776f04bf0d2c1cf3c606e8ba14bd2bec79581435d364c30d0530055",
+      "bytes": 307
+    },
+    {
+      "path": "Code/Models/ring_operator.m",
+      "sha256": "8b3e75ffcdcd6369c2da59b8708249752a373b21dfc31b136f8e071e42e4a953",
+      "bytes": 558
+    },
+    {
+      "path": "Code/Models/rotate_moment_inputs.m",
+      "sha256": "1b3a1aaaa88180f4508976501f5a01bf3c85284ac34c08ec18327fa5f4c68966",
+      "bytes": 144
+    },
+    {
+      "path": "Code/Models/select_target_weighted_probes.m",
+      "sha256": "b2a5049072d32fbc123b4b8a4c55801fc4057d83a7330d9e46e21281d781a7dc",
+      "bytes": 1142
+    },
+    {
+      "path": "Code/Models/write_scientific_json.m",
+      "sha256": "68a99741e7437cde5a64348ddc43b688ba55aff78ebb2f0aa5c79f7ee6805cd1",
+      "bytes": 210
+    },
+    {
+      "path": "Data/Derived/Default_Connection/local_transfer.mat",
+      "sha256": "b4069e4453922c90c5c1e54f82caab3f6ec6ce65ad1c30c5a68f18a560e795f8",
+      "bytes": 489
+    },
+    {
+      "path": "Data/Derived/Default_Connection/prediction_arrays.mat",
+      "sha256": "46d8b30f6408ee52d468bd895839c0e5da0d1679557eabdb7f16d0ae66ab83ee",
+      "bytes": 669888
+    },
+    {
+      "path": "Data/Derived/Probe_Design/equal_energy_intervals.csv",
+      "sha256": "581f186beb648e5e4f6233f67961addc09a7c0c9f182fc321d85b5119095ff4d",
+      "bytes": 273952
+    },
+    {
+      "path": "Data/Derived/Probe_Design/equal_energy_results.csv",
+      "sha256": "af6af61ef87f63a2cda8ace2064743bb037ff3f2dc20f6dfb87bc467cfc0ec3c",
+      "bytes": 32251814
+    },
+    {
+      "path": "Data/Derived/Probe_Design/input_arrays.mat",
+      "sha256": "9b81f96624acae3d536d1ce318eea5c0488046b9ac76a166a696f5a53ea5e3ab",
+      "bytes": 735139
+    },
+    {
+      "path": "Data/Derived/Probe_Design/mixed_amplitude_intervals.csv",
+      "sha256": "c7e6e3eddb1da2c84653066ea9c09c53eceb43682ab9cf86071035b9fc5fe37f",
+      "bytes": 274839
+    },
+    {
+      "path": "Data/Derived/Probe_Design/mixed_amplitude_results.csv",
+      "sha256": "9b32d9eb4e560dca44bef847e9674bd056a477cf0c84bfd782dc56f01e19438f",
+      "bytes": 32640700
+    },
+    {
+      "path": "Data/Derived/Ring_Family/family_arrays.mat",
+      "sha256": "850474f3f44c4df0da9d874143636cc878fba7f57967eadd5f320a725e7f6836",
+      "bytes": 201964637
+    },
+    {
+      "path": "Data/Raw/Default_Connection/baseline_endpoints.csv",
+      "sha256": "1bafde57c49b90431b1eea031f98114e587f7b36de7992c1f7708fd4e2aae774",
+      "bytes": 23327
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P1_inner.csv",
+      "sha256": "3faeaedf56187385d4e70c454b3c31078e1dd683fd3cf8bbbfb39b995e683654",
+      "bytes": 2127635
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P1_outer.csv",
+      "sha256": "4a650f0bbcaf77ac34ec1d945e0f822465e192f2ba4bc64f5aebb0f2d50d4b52",
+      "bytes": 2119028
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P2_inner.csv",
+      "sha256": "d09e29c28f8549d525742519c663a383db7c4cb6363e577e41c3c2c0669e16d6",
+      "bytes": 2128201
+    },
+    {
+      "path": "Data/Raw/Default_Connection/sections_P2_outer.csv",
+      "sha256": "64b0aaa853295390de89328deae97fc5abc7ac33b7289492a0c3ef305c7b14c5",
+      "bytes": 2117654
+    },
+    {
+      "path": "Data/Raw/Default_Connection/training_inner_endpoints.csv",
+      "sha256": "0e9049d99676d3db5988e083b40cda7e9f1622fbfd1fefd0c91d5cf90abfd0c2",
+      "bytes": 102181
+    },
+    {
+      "path": "Data/Raw/Default_Connection/training_outer_endpoints.csv",
+      "sha256": "2ab5880361d74134dee5d60888d73df15f0ea678e1bf4f4bd8abc3f11cfc34b2",
+      "bytes": 102642
+    },
+    {
+      "path": "DEPENDENCIES.md",
+      "sha256": "609d852519b65754274959388e02a8585ce7f45c74ff3bd06753b66a65ad55cc",
+      "bytes": 657
+    },
+    {
+      "path": "README.md",
+      "sha256": "f6da6cb7a3a80e9957274cab46b8ecc367b20b9198c64fd5e4535d5a6ae2206d",
+      "bytes": 5176
+    },
+    {
+      "path": "Resources/algorithm_manifest.json",
+      "sha256": "124a07f31b5b13744afca99c43ac6dba93dd837d06610d443960916056f832f8",
+      "bytes": 7128
+    },
+    {
+      "path": "Resources/input_manifest.json",
+      "sha256": "51e2977f0b449b3ff631e982f38075ed5edd3004c20c4f707e6860db42fb4fb1",
+      "bytes": 4858
+    },
+    {
+      "path": "Resources/probe_parameters.json",
+      "sha256": "213f97766606207a7d446f72a1ab7b8b9b25c62fd841b51152455a94e793fa8f",
+      "bytes": 542
+    },
+    {
+      "path": "run_study.m",
+      "sha256": "1c0914f4ceb19de863577a74e33c1e0549dbb8a73e65fa440e1df01bcd6ecd48",
+      "bytes": 2670
+    }
+  ]
+}

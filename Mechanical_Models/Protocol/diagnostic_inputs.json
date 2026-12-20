@@ -1,0 +1,607 @@
+{
+  "baselines": [
+    {
+      "configuration": "reduced_ray10",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 2,
+        "local_ray_layers": 10
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "Raw/Formulation_Controls/reduced_ray10_contact.csv",
+      "energy": "Raw/Formulation_Controls/reduced_ray10_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_locked_frame_results.csv"
+    },
+    {
+      "configuration": "reduced_ray10_direct_contact",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 2,
+        "local_ray_layers": 10
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "",
+      "energy": "Raw/Formulation_Controls/reduced_ray10_direct_contact_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_direct_contact_locked_frame_results.csv"
+    },
+    {
+      "configuration": "incompatible_ray10",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 2,
+        "local_ray_layers": 10
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "Raw/Formulation_Controls/incompatible_ray10_contact.csv",
+      "energy": "Raw/Formulation_Controls/incompatible_ray10_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray10_locked_frame_results.csv"
+    },
+    {
+      "configuration": "incompatible_ray20",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 4,
+        "local_ray_layers": 20
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "",
+      "energy": "Raw/Formulation_Controls/incompatible_ray20_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray20_locked_frame_results.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 8,
+        "local_ray_layers": 40
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "",
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_locked_frame_results.csv"
+    },
+    {
+      "configuration": "enhanced_ray10",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 2,
+        "local_ray_layers": 10
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "Raw/Formulation_Controls/enhanced_ray10_contact.csv",
+      "energy": "Raw/Formulation_Controls/enhanced_ray10_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray10_locked_frame_results.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 4,
+        "local_ray_layers": 20
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "",
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_locked_frame_results.csv"
+    },
+    {
+      "configuration": "enhanced_ray40",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 8,
+        "local_ray_layers": 40
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "",
+      "energy": "Raw/Formulation_Controls/enhanced_ray40_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray40_locked_frame_results.csv"
+    },
+    {
+      "configuration": "enhanced_ray80",
+      "geometry": {
+        "n_bolts": 8,
+        "bolt_radius_mm": 350.0,
+        "inner_radius_mm": 280.0,
+        "outer_radius_mm": 420.0,
+        "thickness_mm": 35.0,
+        "bolt_effective_length_mm": 90.0,
+        "nside": 12,
+        "nz": 6,
+        "local_ray_subdivisions": 16,
+        "local_ray_layers": 80
+      },
+      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "contact": "",
+      "energy": "Raw/Formulation_Controls/enhanced_ray80_locked_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray80_locked_frame_results.csv"
+    }
+  ],
+  "probes": [
+    {
+      "configuration": "reduced_ray10",
+      "name": "reduced_ray10_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10",
+      "name": "reduced_ray10_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10",
+      "name": "reduced_ray10_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10",
+      "name": "reduced_ray10_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10_direct_contact",
+      "name": "reduced_ray10_direct_contact_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10_direct_contact",
+      "name": "reduced_ray10_direct_contact_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10_direct_contact",
+      "name": "reduced_ray10_direct_contact_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "reduced_ray10_direct_contact",
+      "name": "reduced_ray10_direct_contact_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/reduced_ray10_direct_contact_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray10",
+      "name": "incompatible_ray10_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray10_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray10_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray10_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray10",
+      "name": "incompatible_ray10_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray10_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray10_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray10_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray10",
+      "name": "incompatible_ray10_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray10_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray10_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray10_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray10",
+      "name": "incompatible_ray10_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray10_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray10_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray10_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray20",
+      "name": "incompatible_ray20_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray20_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray20_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray20_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray20",
+      "name": "incompatible_ray20_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray20_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray20_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray20_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray20",
+      "name": "incompatible_ray20_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray20_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray20_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray20_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray20",
+      "name": "incompatible_ray20_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray20_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray20_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray20_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "name": "incompatible_ray40_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray40_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "name": "incompatible_ray40_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray40_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "name": "incompatible_ray40_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray40_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "name": "incompatible_ray40_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray40_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray10",
+      "name": "enhanced_ray10_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray10_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray10_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray10_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray10",
+      "name": "enhanced_ray10_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray10_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray10_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray10_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray10",
+      "name": "enhanced_ray10_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray10_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray10_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray10_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray10",
+      "name": "enhanced_ray10_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray10_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray10_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray10_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "name": "enhanced_ray20_inner_N_positive",
+      "location": "inner",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_inner_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_inner_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray20_inner_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "name": "enhanced_ray20_inner_N_negative",
+      "location": "inner",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_inner_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_inner_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray20_inner_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "name": "enhanced_ray20_inner_Mx_positive",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_inner_Mx_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_inner_Mx_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray20_inner_Mx_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "name": "enhanced_ray20_inner_Mx_negative",
+      "location": "inner",
+      "axis": "Mx",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_inner_Mx_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_inner_Mx_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray20_inner_Mx_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "name": "enhanced_ray20_outer_N_positive",
+      "location": "outer",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_outer_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_outer_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray20_outer_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray20",
+      "name": "enhanced_ray20_outer_N_negative",
+      "location": "outer",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray20_outer_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray20_outer_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray20_outer_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray40",
+      "name": "enhanced_ray40_outer_N_positive",
+      "location": "outer",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray40_outer_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray40_outer_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray40_outer_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray40",
+      "name": "enhanced_ray40_outer_N_negative",
+      "location": "outer",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray40_outer_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray40_outer_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray40_outer_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "name": "incompatible_ray40_outer_N_positive",
+      "location": "outer",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_outer_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_outer_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray40_outer_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "incompatible_ray40",
+      "name": "incompatible_ray40_outer_N_negative",
+      "location": "outer",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/incompatible_ray40_outer_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/incompatible_ray40_outer_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/incompatible_ray40_outer_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray80",
+      "name": "enhanced_ray80_outer_N_positive",
+      "location": "outer",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray80_outer_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray80_outer_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray80_outer_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray80",
+      "name": "enhanced_ray80_outer_N_negative",
+      "location": "outer",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray80_outer_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray80_outer_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray80_outer_N_negative_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray40_strict",
+      "name": "enhanced_ray40_strict_outer_N_positive",
+      "location": "outer",
+      "axis": "N",
+      "sign": 1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray40_strict_outer_N_positive_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray40_strict_outer_N_positive_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray40_strict_outer_N_positive_endpoint_bolt_sections.csv"
+    },
+    {
+      "configuration": "enhanced_ray40_strict",
+      "name": "enhanced_ray40_strict_outer_N_negative",
+      "location": "outer",
+      "axis": "N",
+      "sign": -1,
+      "amplitude_N": 400,
+      "energy": "Raw/Formulation_Controls/enhanced_ray40_strict_outer_N_negative_energy_history.csv",
+      "endpoint": "Raw/Formulation_Controls/enhanced_ray40_strict_outer_N_negative_frame_results.csv",
+      "sections": "Raw/Formulation_Controls/enhanced_ray40_strict_outer_N_negative_endpoint_bolt_sections.csv"
+    }
+  ],
+  "labels": [
+    "reduced_ray10",
+    "reduced_ray10_direct_contact",
+    "incompatible_ray10",
+    "incompatible_ray20",
+    "incompatible_ray40",
+    "enhanced_ray10",
+    "enhanced_ray20",
+    "enhanced_ray40",
+    "enhanced_ray80",
+    "enhanced_ray40_strict"
+  ]
+}

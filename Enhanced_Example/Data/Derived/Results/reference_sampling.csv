@@ -1,0 +1,4 @@
+functional,comparison,worst_bolt_range_change,D3_change,D5_change,sampling_pass
+mean_force,temporal_nested_subset,0.00343984822208233,0.00492572008447914,0.0088309404722464,1
+fixed_point_stress,temporal_nested_subset,0.00141844133349061,0.00321785000026262,0.0058548516155647,1
+fixed_point_stress,angular_64_to_128,0.000708953882591157,0.00124898485544698,0.00203803806034033,1
