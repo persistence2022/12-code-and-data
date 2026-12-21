@@ -2,11 +2,11 @@
 
 ## Scope
 
-The pooled models share the 27 distinct inner-radius calibration states. Only calibration responses enter basis selection and coefficient estimation. The prescribed P3 and P1 histories were available during model development. The calculations use stored section forces and moments.
+The pooled models share the 27 distinct inner-radius calibration states. The nine groups of calibration responses define the basis selection criterion and supply the observations for coefficient estimation. The prescribed P3 and P1 histories were available during model development. The calculations use stored section forces and moments.
 
 ## Reproduction
 
-Use Python 3.10 or later and NumPy. Retain the parent folder containing P3_cycles.py, section_response.py and ring_design.py. From the Data and Code folder, run
+Use Python 3.12 with NumPy and SciPy. Retain the parent folder containing P3_cycles.py, section_response.py and ring_design.py. From the Data and Code folder, run
 
     python -B Additional_Analyses/study/pooled_model.py .
 
@@ -81,3 +81,19 @@ The input files are the two endpoint_bolt_endforces.csv tables in Mechanical_Mod
 Table S30 uses the 12-element, 64-interval rows of opposite_phase_bounds.csv. Pair means use opposite phases in the second cycle, dropping the last sample at the repeated phase. Force errors are in newtons. Divide the lower bound by the full second-cycle force span for the dimensionless fraction bound_over_span. The phase of each extreme refers to the first point of its pair. The quadrature bound uses only the pairs starting at 0 and 90 degrees. The smallest and largest fit errors are extrema over starting phases of the maximum pointwise absolute error. In opposite_phase_fits.csv each start angle selects four phases of the first cycle for the affine fit. The counting window is always the entire second cycle. The two cycles are successive parts of one loading history.
 
 Table S31 uses the fifth-power fixed-point nominal stress rows in temporal_sampling.csv. The hinge coefficients are estimated once from all 27 states. The same coefficients predict both cycles. The reference and prediction are subsampled together before counting at 128 angles per section. The two-cycle record contains the common endpoint once. Each ratio divides the largest predicted demand by the largest reference demand. The peaks may occur at different locations. Relative errors and location regret are fractions. The worst index and the two associated stress spans refer to the point with the largest relative span error.
+
+## Affine fits, counting windows and contact fields
+
+Run the following command from Data and Code after pooled_model.py. This analysis also requires SciPy for linear programming and MATLAB arrays. The calculation used Python 3.12.16, NumPy 2.5.5 and SciPy 1.18.1. An optional second argument directs the six tables to another folder.
+
+    python -B Additional_Analyses/study/affine_diagnostics.py .
+
+For P1, inner and outer use the mean of 12 section forces per bolt from endpoint_bolt_sections.csv. The three default cases use the last record of each load step in Prestress_Geometry. In affine_limits.csv the reference span and minimax error use all 65 second-cycle endpoints. The lower bound is half the range of the 32 opposite-phase means from the first 64 samples of that cycle. The linear program minimizes the largest absolute residual over a constant, sine and cosine at the fundamental frequency. All three coefficients are free. The solver checks the objective against the maximum residual and the dual value.
+
+The four rows per case in affine_certificates.csv identify the active samples of bolt 4. Indices start at zero in cycle 2. The columns of X are one, sine and cosine. For the four active indices J, append the alternating residual signs to X[J] to form K. Solve Kb = y[J] for the intercept, sine coefficient, cosine coefficient and error, using the four observed forces y[J]. The first three components of b define the fitted history. Its largest absolute residual over all 65 samples is the upper bound. Solving the transposed system with right-hand side (0, 0, 0, 1) gives the weights. They annihilate all three columns of X[J] and have unit sum of absolute values. The absolute weighted sum of the four forces thus bounds the maximum error of every fit from below. Both bounds and the linear program have the same value to numerical precision.
+
+In phase_designs.csv each start_deg selects four first-cycle samples at 90° intervals. An ordinary least-squares fit predicts the second cycle. The two_pair_bound_N column uses the same four phases in the second cycle at the reference peak bolt. Finite records retain both endpoints. Repeating records rotate the first 64 samples of each bolt history to its own maximum and append the first value. In window_shifts.csv the inner case instead uses a common counting origin shift_deg for all reference and fitted histories, again closing each sequence after 64 intervals. Both tables report exponents 3 and 5, with a force normalization of 34 kN. The peak ratio divides the predicted maximum by the reference maximum. Location match requires the same bolt. Joint acceptance requires a peak ratio from 0.90 to 1.10, worst relative span error at most 0.05 and location regret at most 0.05. The span denominator has a 100 N floor. Regret is the fractional loss in reference demand at the predicted peak bolt.
+
+The section_domains.csv table uses the first P1 cycle and all 257 P3 endpoints with the corresponding pooled hinge predictions in histories. For each domain, maximize the finite-record demand independently over eight bolts, the included sections and 128 material angles. The reference_drop column gives the fractional loss from the full 12-section reference peak.
+
+The pressure_centroids.csv table lists the six local probes after the initial state and the 257 P3 endpoints, numbered from one within each series. Contact area sums tributary areas where pressure exceeds 0.0001 MPa. The area flag includes both endpoints of the probe interval. The pressure integral and the first moments use all nodal pressures times their tributary areas. Radius is the distance of the pressure centroid from the flange axis. The contact_force_N and relative_error columns give the magnitude of the recorded vertical contact force and the absolute relative error of the integral against that magnitude. These fields are empty for the probes.

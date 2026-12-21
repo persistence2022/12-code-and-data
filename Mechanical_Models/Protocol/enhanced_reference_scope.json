@@ -1,7 +1,7 @@
 {
-  "geometry": "Eight bolts,35mm plates,90mm original12 beams,uniform34kN pretension. Enhanced reduced integration,40/80 transverse ray layers,12 sector-side divisions,6 thickness layers.",
-  "comparison": "Same65 endpoints of the first P1 cycle. Initialization from Lock is excluded from fatigue counting.",
-  "sampling": "96 original material sections and128 fixed circumference positions. The same physical input history is paired before outputs are compared.",
-  "whole_ray80_history": "Only the complete first cycle is used. Later interrupted states are excluded.",
-  "qualification": "The six reported5% checks apply to this paired first cycle. The new P3 cycle has its own output-sampling checks."
+  "geometry": "Eight bolts with 34 kN pretension each connect two 35 mm plates. Each 90 mm bolt has 12 beam elements. The reduced-integration mesh uses enhanced hourglass control, 40 or 80 transverse layers, 12 divisions per sector side and six layers through each plate.",
+  "comparison": "The comparison uses the same 65 endpoints of the first P1 cycle. Counting starts after the initial transition from the locked state.",
+  "sampling": "Both solutions use the same load history, 96 original material sections and 128 angular positions per section.",
+  "whole_ray80_history": "The 80-layer comparison uses the complete first cycle.",
+  "qualification": "The six comparisons at a tolerance of 5% use the paired first cycle. P3 uses a separate sampling study."
 }

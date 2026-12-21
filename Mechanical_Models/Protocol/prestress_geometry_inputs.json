@@ -1,6 +1,6 @@
 {
-  "formulation": "Default reduced-integration coarse model. These are separate numerical controls, not enhanced-reference cases.",
-  "counting": "Two P1 cycles,129 endpoints,common34000N reference. Each bolt target is the mean of its12 original SF1 values.",
+  "formulation": "The preload and geometry comparisons use the coarse mesh with default reduced integration.",
+  "counting": "Two P1 cycles share one endpoint, giving 129 samples. The common reference force is 34,000 N. Each bolt force is the mean of the 12 original SF1 values.",
   "cases": [
     {
       "name": "default_uniform",

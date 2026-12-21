@@ -96,7 +96,7 @@ Fresh solves and native output extraction use a licensed Abaqus/Standard 2025 in
 
 ## Prediction errors, probe design and symmetry pooling
 
-The data folder is the repository root. Use a writable working copy of the archive with Python 3.10 or later and NumPy installed. Run these commands from the directory containing this file. Each script writes the corresponding results beside its source and replaces tables with the same names. The archived simulation outputs are read only.
+The data folder is the repository root. Use a writable working copy of the archive with Python, NumPy and SciPy installed. The affine and contact calculations use Python 3.12.16, NumPy 2.5.5 and SciPy 1.18.1. Run these commands from the directory containing this file. Each script writes the corresponding results beside its source and replaces tables with the same names. The archived simulation outputs are read only.
 
 ```text
 python -B Additional_Analyses/P3_cycles.py .
@@ -107,6 +107,7 @@ python -B Additional_Analyses/study/path_sensitivity.py .
 python -B Additional_Analyses/study/decision_rules.py .
 python -B Additional_Analyses/study/opposite_phase.py .
 python -B Additional_Analyses/study/temporal_sampling.py .
+python -B Additional_Analyses/study/affine_diagnostics.py .
 python -B Additional_Analyses/variable_blocks.py
 ```
 
@@ -120,6 +121,10 @@ python -B Additional_Analyses/variable_blocks.py
 | Additional load directions and peak acceptance under beam refinement | `study/probe_shortfall.csv` and `study/peak_margins.csv` |
 | Opposite-phase bounds and four-phase fits on P1 (Table S30) | `study/opposite_phase_bounds.csv` and `study/opposite_phase_fits.csv` |
 | Paired temporal sampling on P1 (Table S31) | `study/temporal_sampling.csv` |
+| Pointwise affine limits and active phases (Table S32) | `study/affine_limits.csv` and `study/affine_certificates.csv` |
+| Calibration phase and counting windows (Figure 9) | `study/phase_designs.csv` and `study/window_shifts.csv` |
+| Nominal stress sampling domain (Table S33) | `study/section_domains.csv` |
+| Pressure centroids (Section S15.9) | `study/pressure_centroids.csv` |
 | Refits after omitting calibration groups | `study/group_deletions.csv` and `study/group_summary.csv` |
 | Closed variable-amplitude ring histories | `block_phases.csv`, `variable_blocks.csv` |
 
@@ -133,10 +138,11 @@ For Figure S19(f), apply the inner-radius maps in `Mathematical_Models/Data/Deri
 
 ## Figures
 
-The separate Figures directory supplied with the article contains the editable PowerPoint diagrams and MATLAB figure files alongside their vector exports. The native MATLAB objects include the plotted coordinates. The following commands regenerate Figure 8 in the analysis directory from the P3 and pooled regression tables.
+The separate Figures directory supplied with the article contains the editable PowerPoint diagrams and MATLAB figure files alongside their vector exports. The native MATLAB objects include the plotted coordinates. The following commands regenerate Figures 8 and 9 in the analysis directory from the P3, pooled regression and phase tables.
 
 ```matlab
 a = fullfile(pwd,'Additional_Analyses');
 addpath(a)
 Figure_8(a)
+Figure_9(a)
 ```

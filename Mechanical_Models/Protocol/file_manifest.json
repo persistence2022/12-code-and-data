@@ -302,23 +302,23 @@
     },
     {
       "path": "Protocol/diagnostic_inputs.json",
-      "sha256": "7275a4b8010ffc05931cac39339362978efef03734d1516fc3d0253e9ae5382e",
-      "bytes": 26519
+      "sha256": "fec24c403f47280bf5eacba68f1f4d016b997d87ff2072f8f2db144f1decd33f",
+      "bytes": 27266
     },
     {
       "path": "Protocol/enhanced_reference_scope.json",
-      "sha256": "f8e298da794e6d9f2f33b85a462c90b5e1fb0c991b0b79c2dd1d8abbd1ae7f53",
-      "bytes": 713
+      "sha256": "dba6d3361fb308ca388229b0d7ec975fa5a9b32a83db599ef6335443613e79b9",
+      "bytes": 771
     },
     {
       "path": "Protocol/mechanical_inputs.json",
-      "sha256": "7e604680d3efcf938b1f6d08ada09f42da188afae6730eede58928bd60b9b664",
-      "bytes": 32254
+      "sha256": "8a8026a9e40093fe47959e8f6190259edf53f41dd8055c4b1acb1b25532311ad",
+      "bytes": 32503
     },
     {
       "path": "Protocol/prestress_geometry_inputs.json",
-      "sha256": "57cb9e779d72ddf75cec43241681c104d26ee9b1bdda5f837229d1cd166a1690",
-      "bytes": 6777
+      "sha256": "4bb13709e1dd3e7270ba1e7e012be474fdbb8101c1f303db58847fae5cc4daae",
+      "bytes": 6799
     },
     {
       "path": "Raw/Beam_Sampling/inner_beam12/endpoint_bolt_endforces.csv",

@@ -14,7 +14,7 @@
         "local_ray_subdivisions": 2,
         "local_ray_layers": 10
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "Raw/Formulation_Controls/reduced_ray10_contact.csv",
       "energy": "Raw/Formulation_Controls/reduced_ray10_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/reduced_ray10_locked_frame_results.csv"
@@ -33,7 +33,7 @@
         "local_ray_subdivisions": 2,
         "local_ray_layers": 10
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "",
       "energy": "Raw/Formulation_Controls/reduced_ray10_direct_contact_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/reduced_ray10_direct_contact_locked_frame_results.csv"
@@ -52,7 +52,7 @@
         "local_ray_subdivisions": 2,
         "local_ray_layers": 10
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "Raw/Formulation_Controls/incompatible_ray10_contact.csv",
       "energy": "Raw/Formulation_Controls/incompatible_ray10_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/incompatible_ray10_locked_frame_results.csv"
@@ -71,7 +71,7 @@
         "local_ray_subdivisions": 4,
         "local_ray_layers": 20
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "",
       "energy": "Raw/Formulation_Controls/incompatible_ray20_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/incompatible_ray20_locked_frame_results.csv"
@@ -90,7 +90,7 @@
         "local_ray_subdivisions": 8,
         "local_ray_layers": 40
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "",
       "energy": "Raw/Formulation_Controls/incompatible_ray40_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/incompatible_ray40_locked_frame_results.csv"
@@ -109,7 +109,7 @@
         "local_ray_subdivisions": 2,
         "local_ray_layers": 10
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "Raw/Formulation_Controls/enhanced_ray10_contact.csv",
       "energy": "Raw/Formulation_Controls/enhanced_ray10_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/enhanced_ray10_locked_frame_results.csv"
@@ -128,7 +128,7 @@
         "local_ray_subdivisions": 4,
         "local_ray_layers": 20
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "",
       "energy": "Raw/Formulation_Controls/enhanced_ray20_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/enhanced_ray20_locked_frame_results.csv"
@@ -147,7 +147,7 @@
         "local_ray_subdivisions": 8,
         "local_ray_layers": 40
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "",
       "energy": "Raw/Formulation_Controls/enhanced_ray40_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/enhanced_ray40_locked_frame_results.csv"
@@ -166,7 +166,7 @@
         "local_ray_subdivisions": 16,
         "local_ray_layers": 80
       },
-      "material": "Elastic plate E210000 MPa nu0.3; beam-bolt E206000 MPa nu0.3. Frictionless hard contact.",
+      "material": "Elastic moduli are 210,000 MPa for the plates and 206,000 MPa for the beam bolts. Both materials have a Poisson ratio of 0.3. The interface uses frictionless hard contact.",
       "contact": "",
       "energy": "Raw/Formulation_Controls/enhanced_ray80_locked_energy_history.csv",
       "endpoint": "Raw/Formulation_Controls/enhanced_ray80_locked_frame_results.csv"
