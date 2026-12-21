@@ -105,6 +105,8 @@ python -B Additional_Analyses/section_response.py .
 python -B Additional_Analyses/study/pooled_model.py .
 python -B Additional_Analyses/study/path_sensitivity.py .
 python -B Additional_Analyses/study/decision_rules.py .
+python -B Additional_Analyses/study/opposite_phase.py .
+python -B Additional_Analyses/study/temporal_sampling.py .
 python -B Additional_Analyses/variable_blocks.py
 ```
 
@@ -116,6 +118,8 @@ python -B Additional_Analyses/variable_blocks.py
 | Pooled regression and grouped diagnostics | `study/pooled_comparison.csv`, `study/grouped_diagnostic.csv`, `study/training_screen.csv` and `study/histories` |
 | P1 cycle boundaries, beam refinement and angular grids | `study/consecutive_cycles.csv` and `study/angular_sensitivity.csv` |
 | Additional load directions and peak acceptance under beam refinement | `study/probe_shortfall.csv` and `study/peak_margins.csv` |
+| Opposite-phase bounds and four-phase fits on P1 (Table S30) | `study/opposite_phase_bounds.csv` and `study/opposite_phase_fits.csv` |
+| Paired temporal sampling on P1 (Table S31) | `study/temporal_sampling.csv` |
 | Refits after omitting calibration groups | `study/group_deletions.csv` and `study/group_summary.csv` |
 | Closed variable-amplitude ring histories | `block_phases.csv`, `variable_blocks.csv` |
 
@@ -123,7 +127,9 @@ In the P3 table, `reported` retains both finite-record endpoints and `shift_0` c
 
 ## Mapping results to the article
 
-The enumerated family supplies Figure 2. The six-port and beam solutions supply Figures 3 and 7. The paired equal-norm experiment supplies Figure 4. The default predictions and stress reconstructions supply Figures 5 and 6. The finite P3 rows in P3_cycles.csv and pooled_comparison.csv supply the peak ratios in Table 1. The variable-amplitude graph uses block 7 and bolt 3 as its example. The 40-layer P1 comparisons keep the predicted histories fixed when changing the reference discretization. Technical details for the grouped refits and angular grids appear in the pooled regression guide.
+The enumerated family supplies Figure 2. The six-port and beam solutions supply Figures 3 and 7. The paired equal-norm experiment supplies Figure 4. The default predictions and stress reconstructions supply Figures 5 and 6. The finite P3 rows in P3_cycles.csv and pooled_comparison.csv supply the peak ratios in Table 1. The variable-amplitude graph uses block 7 and bolt 3 as its example. The 40-layer P1 beam comparisons keep the predicted histories fixed at each sampling rate. The opposite-phase bound uses second-cycle force pairs. The four-phase fits use the first cycle and are evaluated on the second cycle of the same load path. Technical details for the grouped refits and angular grids appear in the pooled regression guide.
+
+For Figure S19(f), apply the inner-radius maps in `Mathematical_Models/Data/Derived/Default_Connection/prediction_arrays.mat` to the last frame of each loading step in the P1 histories listed in `Mechanical_Models/Protocol/prestress_geometry_inputs.json`. Use the three load columns N_N, Mx_Nmm/350 and My_Nmm/350 with `predict_default_response_models`. Add the difference between the case and uniform locked forces to each predicted bolt history for the updated baseline. The first row of each path table gives the forces at zero external load. Normalize the root-mean-square error across all 129 endpoints and eight bolts by 34,000 N. A constant shift of each prediction preserves its rainflow ranges.
 
 ## Figures
 
